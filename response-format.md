@@ -1,7 +1,10 @@
 ## json
 
 ### Error
-`{error: true, data: {message: "Shit happens"}}`
-
+```json
+{error: true, data: {message: "Shit happens"}}
+```
 ### OK
-`{error: false, data: {count: 88, pos: 33, neg: 77}}`
+```json
+{error: false, data: {count: 88, pos: 33, neg: 77}}
+```
