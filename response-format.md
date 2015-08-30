@@ -1,7 +1,7 @@
 ## json
 
 ### Error
-```json
+```javascript
 {
   error: true, 
   data: {
@@ -10,7 +10,7 @@
 }
 ```
 ### OK
-```json
+```javascript
 {
   error: false, 
   data: {
