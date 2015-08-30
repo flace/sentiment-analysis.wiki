@@ -34,8 +34,7 @@
         {x: '2015-07-20', y: '-1'},
         ... 
       ],
-      key: 'Worldwide',
-      color: '#ff7f0e'
+      key: 'Worldwide'
     }]
   }    
 }
